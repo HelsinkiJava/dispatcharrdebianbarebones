@@ -1,0 +1,35 @@
+Django
+psycopg2-binary
+celery[redis]
+djangorestframework
+requests
+psutil
+pillow
+drf-yasg
+drf-spectacular
+streamlink
+python-vlc
+yt-dlp
+gevent
+daphne
+uwsgi
+django-cors-headers
+djangorestframework-simplejwt
+m3u8
+rapidfuzz
+regex # Required by transformers but also used for advanced regex features
+tzlocal
+pytz
+python-dotenv
+
+# PyTorch dependencies (CPU only)
+--extra-index-url https://download.pytorch.org/whl/cpu/
+torch
+
+# ML/NLP dependencies
+sentence-transformers
+channels
+channels-redis
+django-filter
+django-celery-beat
+lxml
